@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <style>
+        /* FUENTE GENERAL */
+        body{
+            background-color: #f6e7c1; /* fondo suave */
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+            color: #5a3d1c;
+        }
+
+        /* TÍTULO */
+        h1{
+            color: #835608;
+            font-weight: 700;
+        }
+
+        /* TEXTO */
+        p{
+            font-size: 0.95rem;
+        }
+
+        /* ANIMALITOS */
+        .card{
+            border: none;
+        border-radius: 20px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        transition: transform 0.3s, box-shadow 0.3s;
+        margin-bottom: 2rem;
+        background-color: #fffaf0;
+    }
+
+    .card:hover{
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    }
+
+    /* IMÁGENES */
+    .card img{
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+
+    /* TITULO DE CADA MASCOTA */
+    .card-title{
+        color: #835608;
+        font-weight: 600;
+    }
+
+    /* BOTÓN */
+    .btn-primary{
+        background-color: #cc8e23; /* rosado */
+        border: none;
+        border-radius: 25px;
+        padding: 8px 20px;
+        font-weight: 600;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn-primary:hover{
+        background-color: #d8709f;
+        transform: scale(1.05);
+    }
+
+    /* CONTENEDOR */
+    .container{
+        max-width: 1200px;
+    }
+
+        .card{
+            margin-bottom: 2rem;
+            margin-right: 2rem;
+        }
+        #catalago{
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container my-4">
+    <div class="text-center mb-4">
+        <h1>Catálogo de Mascotas</h1>
+        <p>Amigos fieles de nuestro rescate animalitos</p>
+    </div>
+
+    <div class="row justify-content-center">
+
+        <!-- GATITO 1 -->
+        <div class="col-md-4 col-lg-3">
+            <div class="card">
+                <img src="../../public/images/Gatito 1.png" class="card-img-top img-fluid" alt="Gatito">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Luna</h5>
+                    <p class="card-text">Gatita cariñosa.</p>
+                    <p class="card-text">1 añito</p>                   
+                    <a href="adoptar.html" class="btn btn-primary">Adoptar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- GATITO 2 -->
+        <div class="col-md-4 col-lg-3">
+            <div class="card">
+                <img src="../../public/images/Gatito 2.png" class="card-img-top img-fluid" alt="Gatito">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Simba</h5>
+                    <p class="card-text">Juguetón y amigable.</p>
+                    <p class="card-text">2 añitos</p>                   
+                    <a href="adoptar.html" class="btn btn-primary">Adoptar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- GATITO 3 -->
+        <div class="col-md-4 col-lg-3">
+            <div class="card">
+                <img src="../../public/images/Gatito 3.png" class="card-img-top img-fluid" alt="Gatito">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Michi</h5>
+                    <p class="card-text">Tranquilo y dormilón.</p>
+                    <p class="card-text">8 meses</p>                   
+                    <a href="adoptar.html" class="btn btn-primary">Adoptar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERRITO 1-->
+        <div class="col-md-4 col-lg-3">
+            <div class="card">
+                <img src="../../public/images/Perrito 1.png" class="card-img-top img-fluid" alt="Perrito">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Rocky</h5>
+                    <p class="card-text">Perrito fiel y protector.</p>
+                    <p class="card-text">1 añito</p>                   
+                    <a href="adoptar.html" class="btn btn-primary">Adoptar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERRITO 2 -->
+        <div class="col-md-4 col-lg-3">
+            <div class="card">
+                <img src="../../public/images/Perrito 2.png" class="card-img-top img-fluid" alt="Perrito">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Max</h5>
+                    <p class="card-text">Muy activo y juguetón.</p>
+                    <p class="card-text">3 meses</p>                   
+                    <a href="adoptar.html" class="btn btn-primary">Adoptar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERRITO 3 -->
+        <div class="col-md-4 col-lg-3">
+            <div class="card">
+                <img src="../../public/images/Perrito 3.png" class="card-img-top img-fluid" alt="Perrito">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Toby</h5>
+                    <p class="card-text">Cariñoso y obediente.</p>
+                    <p class="card-text">1 añito y medio</p>                   
+                    <a href="../../adoptar.html" class="btn btn-primary">Adoptar</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+</body>
+</html>

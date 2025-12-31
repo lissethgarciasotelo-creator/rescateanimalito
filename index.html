@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Rescate de animalitos en situación de calle y adopción responsable">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas de Amor</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  
+  <style>
+    /* GENERAL */
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #d1b67f;
+      color: #333;
+    }
+    a { text-decoration: none; }
+
+    /* ENCABEZADO CENTRADO */
+    .header {
+      padding: 20px 0;
+      background: linear-gradient(90deg, #eeca6e, #dcba5f);
+      color: white;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .header img {
+      width: 100px;
+      border-radius: 50%;
+      border: 3px solid white;
+      display: block;
+      margin: 0 auto 10px auto;
+    }
+
+    .header h1 {
+      font-size: 2em;
+      font-weight: bold;
+      margin: 0;
+      color: #835608;
+      text-shadow: 1px 1px #cfbd83;
+    }
+
+    .header p {
+      font-size: 1em;
+      color: #835608;
+      margin: 5px 0 0 0;
+    }
+
+    /* MENÚ */
+    .menu {
+      display: flex;
+      justify-content: center;
+      background-color: #835608;
+      padding: 10px 0;
+      list-style: none;
+      margin: 0;
+    }
+    .menu li { margin: 0 15px; }
+    .menu a {
+      color: white;
+      font-weight: bold;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+    .menu a:hover {
+      color: #fff0f5;
+      text-shadow: 1px 1px 2px #333;
+    }
+
+    /* SECCIONES */
+    .seccion {
+      max-width: 1000px;
+      margin: 40px auto;
+      background-color: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center; /* centra el contenido */
+    }
+    .seccion h2 {
+      font-size: 1.8em;
+      color: #835608;
+      margin-bottom: 15px;
+    }
+
+    /* FORMULARIO */
+    .formulario input, .formulario textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 2px solid #835608;
+      border-radius: 10px;
+      font-size: 1em;
+    }
+    .formulario button {
+      background-color: #835608;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      font-size: 1em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .formulario button:hover {
+      background-color: #8b7f26;
+    }
+
+    /* BENEFICIOS */
+    .beneficios { display: flex; flex-wrap: wrap; justify-content: space-around; }
+    .beneficio {
+      width: 280px;
+      margin: 10px;
+      padding: 20px;
+      background: #d0c186;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    /* PIE DE PÁGINA */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #835608;
+      color: white;
+      margin-top: 30px;
+      font-size: 1em;
+    }
+    .footer a { color: #fff0f5; }
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO CENTRADO -->
+  <header class="header">
+    <img src="images/PatitasdeAmor.png" alt="Patitas de Amor">
+    <h1>Rescate de Animalitos</h1>
+    <p>Amor, cuidado y una segunda oportunidad 🐶🐱</p>
+  </header>
+
+  <!-- MENÚ -->
+  <nav>
+    <ul class="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Quiénes somos</a></li>
+      <li><a href="views/animal/catalago.html">Catálago</a></li>
+      <li><a href="#beneficios">Beneficios</a></li>
+      <li><a href="adoptar.html">Adoptar</a></li>
+      <li><a href="#reportar">Reportar</a></li>
+    </ul>
+  </nav>
+
+  <!-- SECCIONES -->
+  <section id="inicio" class="seccion">
+    <h2>🐾 Bienvenidos</h2>
+    <p>Somos un rescate dedicado a ayudar animalitos en situación de calle y encontrarles un hogar lleno de amor</p>
+    <p>Un animalito no necesita lujos, solo tu amor</p>
+    <p>RECUERDA: Salvar un animal no cambiará el mundo, pero cambia su mundo para siempre</p>
+  </section>
+
+  <section id="nosotros" class="seccion">
+    <h2>💖 Quiénes somos</h2>
+    <p>Somos un grupo de voluntarios que creemos que cada animalito merece respeto, cuidado y una familia. Rescatamos, cuidamos y damos en adopción responsable 🐕🐈</p>
+    <p>Corazones Unidos para dar amor incondicional hacia los animales. Nuestra misión es rescatar a quienes nos necesitan y encontrar sus hogares amorosos para perros y gatos abandonados</p>
+    <p>Brindando una segunda oportunidad a estos angelitos que sufren en las calles. Y así transformando su dolor en alegría</p>
+  </section>
+
+  <section id="beneficios" class="seccion">
+    <h2>🌟 Beneficios de adoptar</h2>
+    <div class="beneficios">
+      <div class="beneficio">
+        <h3>Compañía</h3>
+        <p>Un animalito te brindará amor y compañía incondicional para siempre.</p>
+      </div>
+      <div class="beneficio">
+        <h3>Responsabilidad</h3>
+        <p>Aprenderás a cuidar y respetar la vida de otro ser vivo.</p>
+        <p>Aprenderás a valorar a los animalitos</p>
+      </div>
+      <div class="beneficio">
+        <h3>Hacer el bien</h3>
+        <p>Salvas la vida de un animalito y le das una segunda oportunidad.</p>
+        <p>Encontrar un amigo fiel</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO REPORTAR -->
+  <section id="reportar" class="seccion formulario">
+    <h2>🚨 Reportar un animalito</h2>
+    <form style="text-align: left; max-width: 500px; margin: 0 auto;">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="text" placeholder="Ubicación del animalito" required>
+      <textarea placeholder="Describe la situación"></textarea>
+      <div style="text-align: right; margin-top: 10px;">
+        <button type="submit">Enviar reporte 💌</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <p>Gracias por ayudar a los animalitos 🐾💖</p>
+    <p>Contacto: <a href="mailto:patitasdeamor@rescateanimalitos.com">patitasdeamor@rescateanimalitos.com</a></p>
+  </footer>
+
+</body>
+</html>
